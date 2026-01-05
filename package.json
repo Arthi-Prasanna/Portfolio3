@@ -1,0 +1,11 @@
+{
+  "name": "venturemond-founder-portfolio",
+  "version": "1.0.0",
+  "description": "Modern startup founder portfolio for VentureMond",
+  "scripts": {
+    "start": "serve ."
+  },
+  "dependencies": {
+    "serve": "^14.2.0"
+  }
+}
